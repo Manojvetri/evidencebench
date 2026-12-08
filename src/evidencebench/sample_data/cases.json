@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What does the FastAPI gateway return when the generation queue is full?",
+    "expected_source": "queue-policy.md",
+    "evidence": "HTTP 429 with a Retry-After header"
+  },
+  {
+    "question": "How long can a request wait for a worker before the scheduler expires it?",
+    "expected_source": "queue-policy.md",
+    "evidence": "more than 15 seconds waiting for a worker"
+  },
+  {
+    "question": "How does the staging worker fit the language model on the GPU?",
+    "expected_source": "model-hosting.md",
+    "evidence": "4-bit weight quantization"
+  },
+  {
+    "question": "What happens when a prompt exceeds the context budget?",
+    "expected_source": "model-hosting.md",
+    "evidence": "returns HTTP 422"
+  },
+  {
+    "question": "How long does the response cache store a completed generation?",
+    "expected_source": "response-cache.md",
+    "evidence": "completed generations for five minutes"
+  },
+  {
+    "question": "Does changing the temperature change the cache key for the same prompt?",
+    "expected_source": "response-cache.md",
+    "evidence": "Changing the temperature therefore produces a different cache key"
+  },
+  {
+    "question": "Which latency metric does the dashboard use for time to first token?",
+    "expected_source": "observability.md",
+    "evidence": "p95 latency metric"
+  },
+  {
+    "question": "Which request content does the service omit from structured logs?",
+    "expected_source": "observability.md",
+    "evidence": "omits raw prompts and generated text"
+  },
+  {
+    "question": "After the backlog hits its ceiling, how soon may a caller resubmit?",
+    "expected_source": "queue-policy.md",
+    "evidence": "Retry-After header set to two seconds"
+  },
+  {
+    "question": "Which HTTP status tells me the input is too long?",
+    "expected_source": "model-hosting.md",
+    "evidence": "returns HTTP 422"
+  },
+  {
+    "question": "How many minutes can callers reuse a successful answer?",
+    "expected_source": "response-cache.md",
+    "evidence": "completed generations for five minutes"
+  },
+  {
+    "question": "Does telemetry retain the actual completion and input verbatim?",
+    "expected_source": "observability.md",
+    "evidence": "omits raw prompts and generated text"
+  }
+]
