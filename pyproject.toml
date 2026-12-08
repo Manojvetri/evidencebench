@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "evidencebench"
-version = "0.1.0"
-description = "A FastAPI evidence retrieval service with an offline benchmark"
+version = "0.2.0"
+description = "A FastAPI service for citation-checked AI answers over local documents"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = ["fastapi>=0.115,<1", "pydantic>=2,<3", "uvicorn>=0.30,<1"]
